@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Liên hệ - Nguyễn Văn A</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo">
+      <span>My Portfolio</span>
+    </div>
+    <div class="menu">
+      <a href="index.html">Trang chủ</a>
+      <a href="about.html">Giới thiệu</a>
+      <a href="contact.html">Liên hệ</a>
+      <a href="lantern.html">Đèn kéo quân</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Liên hệ</h1>
+    <p>Gửi lời nhắn cho mình nhé</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <form id="contactForm">
+        <label>
+          Họ tên
+          <input type="text" id="name" placeholder="Nhập họ tên..." required />
+        </label>
+
+        <label>
+          Email
+          <input type="email" id="email" placeholder="Nhập email..." required />
+        </label>
+
+        <label>
+          Nội dung
+          <textarea id="message" rows="5" placeholder="Nhập nội dung..." required></textarea>
+        </label>
+
+        <button type="submit">Gửi</button>
+      </form>
+
+      <p class="note">(Demo) Form chỉ hiển thị thông báo, chưa gửi lên server.</p>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
